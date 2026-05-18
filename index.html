@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Patrick Lucas</title>
+  <meta name="description" content="Robotics & Software Engineer — Carnegie Mellon ECE & Robotics" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav>
+    <span class="nav-logo">Patrick Lucas</span>
+    <ul class="nav-links">
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main>
+
+    <!-- Hero -->
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <div class="hero-text">
+          <span class="hero-tag">Carnegie Mellon · ECE & Robotics · 3.8 GPA</span>
+          <h1>Robotics &amp;<br>Software Engineer</h1>
+          <p class="hero-sub">
+            ECE senior at CMU with an additional major in Robotics. I work across
+            embedded systems, autonomous robots, and applied ML — building things
+            that work reliably in the real world.
+          </p>
+          <div class="hero-links">
+            <a class="btn btn-primary" href="#projects">View Projects</a>
+            <a class="btn btn-ghost" href="mailto:pat.lucas.pro@gmail.com">Email</a>
+            <a class="btn btn-ghost" href="https://www.linkedin.com/in/patrick-lucas-7linked/" target="_blank" rel="noopener">LinkedIn</a>
+              </div>
+        </div>
+        <img class="hero-photo" src="me.jpg" alt="Patrick Lucas" />
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects">
+      <p class="section-label">Selected Projects</p>
+      <div class="projects-grid">
+
+        <div class="project-card">
+          <div class="project-header">
+            <span class="project-title">Drover</span>
+            <div class="project-links">
+              <a class="project-link" href="https://github.com/PinheadPatty/PACJ" target="_blank" rel="noopener">GitHub</a>
+              <a class="project-link" href="https://pinheadpatty.github.io/PACJ/" target="_blank" rel="noopener">Site</a>
+            </div>
+          </div>
+          <p class="project-desc">
+            Dual-robot system where a drone and rover, each equipped with RGB-D cameras,
+            share mapping data via SLAM for real-time 3D environment reconstruction and
+            live video relay. A custom coupling mechanism automates drone/rover docking,
+            enabling combined flight and locomotion across varied terrain.
+          </p>
+          <div class="project-tags">
+            <span class="tag">ROS 2</span>
+            <span class="tag">SLAM</span>
+            <span class="tag">RGB-D</span>
+            <span class="tag">Python</span>
+            <span class="tag">PX4</span>
+            <span class="tag">Robotics</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-header">
+            <span class="project-title">Dawggles</span>
+            <div class="project-links">
+              <a class="project-link" href="https://github.com/aidanlincke/dawggles" target="_blank" rel="noopener">GitHub</a>
+              <a class="project-link" href="https://course.ece.cmu.edu/~ece500/projects/s26-teamb2/" target="_blank" rel="noopener">Site</a>
+            </div>
+          </div>
+          <p class="project-desc">
+            Wearable AR goggles combining a camera, OLED display, and Pepper's Ghost
+            optics to overlay real-time translated text directly in the user's field of
+            view. Paired with a custom Swift app for on-device interaction. CMU ECE
+            Capstone, Spring 2026.
+          </p>
+          <div class="project-tags">
+            <span class="tag">Hardware</span>
+            <span class="tag">OLED</span>
+            <span class="tag">Computer Vision</span>
+            <span class="tag">Swift</span>
+            <span class="tag">Embedded</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about">
+      <p class="section-label">About</p>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            I'm a senior at Carnegie Mellon studying Electrical &amp; Computer Engineering
+            with an additional major in Robotics (GPA: 3.8). My work spans embedded systems,
+            control theory, computer vision, and deep RL — with experience in hardware/software
+            integration and autonomous systems.
+          </p>
+          <p>
+            Previously interned at ATI Materials designing automated drive and feedback systems
+            for mill safety, and worked as a research assistant at CMU simulating circuits for
+            eye-tracking research. Seeking entry-level roles in robotics or systems engineering.
+          </p>
+          <div class="skills-row">
+            <span class="tag">Python</span>
+            <span class="tag">C</span>
+            <span class="tag">ROS 2</span>
+            <span class="tag">PyTorch</span>
+            <span class="tag">OpenCV</span>
+            <span class="tag">SLAM</span>
+            <span class="tag">Embedded Systems</span>
+            <span class="tag">PCB Design</span>
+            <span class="tag">NumPy</span>
+            <span class="tag">Git</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+      <p class="section-label">Contact</p>
+      <div class="contact-block">
+        <h2>Get in touch</h2>
+        <p>Open to research, internship, and full-time opportunities in robotics and systems engineering.</p>
+        <div class="contact-links">
+          <a class="btn btn-primary" href="mailto:pat.lucas.pro@gmail.com">pat.lucas.pro@gmail.com</a>
+          <a class="btn btn-ghost" href="https://www.linkedin.com/in/patrick-lucas-7linked/" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Patrick Lucas &mdash; Carnegie Mellon University &mdash; <span id="year"></span></p>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>
