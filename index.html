@@ -35,9 +35,9 @@
             <a class="btn btn-primary" href="#projects">View Projects</a>
             <a class="btn btn-ghost" href="mailto:pat.lucas.pro@gmail.com">Email</a>
             <a class="btn btn-ghost" href="https://www.linkedin.com/in/patrick-lucas-7linked/" target="_blank" rel="noopener">LinkedIn</a>
-              </div>
+          </div>
         </div>
-        <img class="hero-photo" src="me.jpg" alt="Patrick Lucas" />
+        <img class="hero-photo" src="me.JPG" alt="Patrick Lucas" />
       </div>
     </section>
 
@@ -48,18 +48,23 @@
 
         <div class="project-card">
           <div class="project-header">
-            <span class="project-title">Drover</span>
+            <span class="project-title">Drover (Team PACJ)</span>
             <div class="project-links">
               <a class="project-link" href="https://github.com/PinheadPatty/PACJ" target="_blank" rel="noopener">GitHub</a>
               <a class="project-link" href="https://pinheadpatty.github.io/PACJ/" target="_blank" rel="noopener">Site</a>
             </div>
           </div>
           <p class="project-desc">
-            Dual-robot system where a drone and rover, each equipped with RGB-D cameras,
-            share mapping data via SLAM for real-time 3D environment reconstruction and
-            live video relay. A custom coupling mechanism automates drone/rover docking,
-            enabling combined flight and locomotion across varied terrain.
+            Dual-robot system pairing a drone and rover, each equipped with RGB-D cameras
+            for SLAM-based mapping and live video relay. A downward-facing camera on the
+            drone uses ArUco marker detection for assisted landing and automated docking
+            with the rover via a custom coupling mechanism. CMU Robotics Capstone, 2026.
           </p>
+          <div class="project-images">
+            <img src="PACJGroup.png" alt="PACJ group photo" class="project-img" />
+            <img src="PACJDroneRover.png" alt="Drone and rover" class="project-img" />
+            <img src="PACJCoupler.png" alt="Coupling mechanism" class="project-img" />
+          </div>
           <div class="project-tags">
             <span class="tag">ROS 2</span>
             <span class="tag">SLAM</span>
@@ -84,12 +89,67 @@
             view. Paired with a custom Swift app for on-device interaction. CMU ECE
             Capstone, Spring 2026.
           </p>
+          <div class="project-images">
+            <img src="DawgglesFront.png" alt="Dawggles front view" class="project-img" />
+            <img src="DawgglesCad.png" alt="Dawggles CAD model" class="project-img" />
+            <img src="DawgglesTranslate.png" alt="Dawggles translation demo" class="project-img" />
+          </div>
           <div class="project-tags">
             <span class="tag">Hardware</span>
             <span class="tag">OLED</span>
             <span class="tag">Computer Vision</span>
             <span class="tag">Swift</span>
             <span class="tag">Embedded</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Course Projects -->
+    <section id="course-projects">
+      <p class="section-label">Additional Course Projects</p>
+      <div class="course-grid">
+
+        <div class="course-card">
+          <video class="course-video" src="Turtlebot3.mp4" controls muted playsinline></video>
+          <div class="course-info">
+            <span class="course-title">Intelligent Robot Systems</span>
+            <p class="course-desc">
+              Implemented autonomous navigation on a TurtleBot3 using ROS 2 and the Nav2 stack.
+              Built a likelihood-field occupancy grid for environment mapping, a particle filter
+              with ICP-based scan matching for localization, RRT* for global path planning, and
+              DWA for real-time local obstacle avoidance.
+            </p>
+            <div class="project-tags">
+              <span class="tag">ROS 2</span>
+              <span class="tag">Nav2</span>
+              <span class="tag">RRT*</span>
+              <span class="tag">DWA</span>
+              <span class="tag">Particle Filter</span>
+              <span class="tag">Python</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="course-card">
+          <video class="course-video" src="Franka.mp4" controls muted playsinline></video>
+          <div class="course-info">
+            <span class="course-title">Robot Kinematics and Dynamics</span>
+            <p class="course-desc">
+              (4x speed) Programmed a 7-DOF Franka Panda arm to pick up a marker and draw
+              on a whiteboard. Derived forward and inverse kinematics from scratch using
+              DH parameters, then planned smooth motions by fitting spline trajectories
+              through a sequence of waypoint transforms: marker grasp, whiteboard
+              approach, stroke start and end, and marker drop-off.
+            </p>
+            <div class="project-tags">
+              <span class="tag">Robot Arm</span>
+              <span class="tag">Forward & Inverse Kinematics</span>
+              <span class="tag">DH Parameters</span>
+              <span class="tag">Spline Trajectories</span>
+              <span class="tag">Python</span>
+            </div>
           </div>
         </div>
 

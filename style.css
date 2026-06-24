@@ -260,6 +260,24 @@ section:first-child {
   margin-bottom: 1.25rem;
 }
 
+.project-images {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.5rem;
+  margin-bottom: 1.25rem;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.project-img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+  background: #111;
+  display: block;
+  border-radius: 4px;
+}
+
 .project-tags {
   display: flex;
   flex-wrap: wrap;
@@ -275,6 +293,53 @@ section:first-child {
   border: 1px solid var(--border);
   border-radius: 4px;
   padding: 0.2rem 0.5rem;
+}
+
+/* ── Course Projects ──────────────────────────────── */
+
+.course-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.25rem;
+}
+
+.course-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  overflow: hidden;
+  transition: background 0.2s;
+}
+
+.course-card:hover {
+  background: #1c1c1c;
+}
+
+.course-video {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  display: block;
+  background: #111;
+  object-fit: cover;
+}
+
+.course-info {
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.course-title {
+  font-size: 0.95rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.course-desc {
+  font-size: 0.875rem;
+  color: var(--muted);
+  line-height: 1.65;
 }
 
 /* ── About ────────────────────────────────────────── */
@@ -376,5 +441,9 @@ footer {
   .project-header {
     flex-direction: column;
     gap: 0.5rem;
+  }
+
+  .course-grid {
+    grid-template-columns: 1fr;
   }
 }
